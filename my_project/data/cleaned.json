@@ -1,0 +1,62 @@
+[
+    {
+        "Country": "World",
+        "Pop_2024": 8119000000,
+        "Pop_2030": 8546000000,
+        "Pop_2050": 9709000000,
+        "Pop_2100": 10349000000,
+        "Average_Population": 9180750000.0,
+        "Total_Growth_Rate_Pct": 27.466436753294744,
+        "CAGR_Pct": 0.3198299771088209
+    },
+    {
+        "Country": "Asia",
+        "Pop_2024": 4773000000,
+        "Pop_2030": 4923000000,
+        "Pop_2050": 5239000000,
+        "Pop_2100": 4700000000,
+        "Average_Population": 4908750000.0,
+        "Total_Growth_Rate_Pct": -1.5294364131573435,
+        "CAGR_Pct": -0.020277587645212147
+    },
+    {
+        "Country": "Africa",
+        "Pop_2024": 1494000000,
+        "Pop_2030": 1688000000,
+        "Pop_2050": 2485000000,
+        "Pop_2100": 3924000000,
+        "Average_Population": 2397750000.0,
+        "Total_Growth_Rate_Pct": 162.65060240963857,
+        "CAGR_Pct": 1.278704359902183
+    },
+    {
+        "Country": "Europe",
+        "Pop_2024": 741000000,
+        "Pop_2030": 736000000,
+        "Pop_2050": 700000000,
+        "Pop_2100": 586000000,
+        "Average_Population": 690750000.0,
+        "Total_Growth_Rate_Pct": -20.917678812415655,
+        "CAGR_Pct": -0.3083143055731541
+    },
+    {
+        "Country": "Latin America",
+        "Pop_2024": 661000000,
+        "Pop_2030": 694000000,
+        "Pop_2050": 742000000,
+        "Pop_2100": 646000000,
+        "Average_Population": 685750000.0,
+        "Total_Growth_Rate_Pct": -2.26928895612708,
+        "CAGR_Pct": -0.03019851310595012
+    },
+    {
+        "Country": "Northern America",
+        "Pop_2024": 384000000,
+        "Pop_2030": 396000000,
+        "Pop_2050": 425000000,
+        "Pop_2100": 435000000,
+        "Average_Population": 410000000.0,
+        "Total_Growth_Rate_Pct": 13.28125,
+        "CAGR_Pct": 0.16421821501648726
+    }
+]
